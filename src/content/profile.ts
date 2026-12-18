@@ -133,6 +133,21 @@ export const projects: Project[] = [
     caseStudy: "/projects/job-tracker",
   },
   {
+    slug: "vancouver-street-trees",
+    name: "Vancouver Street Trees",
+    summary:
+      "An interactive D3 map of the city's 184,000+ street trees from City of Vancouver open data. Filter by tree type, compare neighbourhoods by count or trees per km², and find the cherry blossoms. Keyboard and screen reader accessible, refreshed daily.",
+    stack: ["Next.js", "React", "TypeScript", "D3", "Open data API", "Jest"],
+    live: "https://vancouver-street-trees.vercel.app",
+    code: "https://github.com/RimzimM/vancouver-street-trees",
+    image: {
+      src: "/images/vancouver-street-trees.jpg",
+      alt: "Map of Vancouver neighbourhoods shaded by number of cherry and plum trees, with Kitsilano selected",
+      width: 1024,
+      height: 992,
+    },
+  },
+  {
     slug: "portfolio",
     name: "This portfolio",
     summary:

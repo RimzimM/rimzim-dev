@@ -19,7 +19,7 @@ My personal site: about me, experience, projects and a case study. Built with **
 
 | Route | What's there |
 | --- | --- |
-| `/` | Intro, highlights, about and skills, experience, projects, contact |
+| `/` | Intro, highlights, about and skills, experience, projects (Job Tracker, Vancouver Street Trees, this site), contact |
 | `/projects/job-tracker` | Case study: problem, key decisions, accessibility, testing |
 
 ## Run it locally
