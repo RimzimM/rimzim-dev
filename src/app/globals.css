@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Class-based dark mode, so the toggle can override the system setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --color-accent-50: #effbf9;
+  --color-accent-100: #c8f2ec;
+  --color-accent-200: #93e4da;
+  --color-accent-300: #5bcfc3;
+  --color-accent-400: #2eb3a8;
+  --color-accent-500: #16968c;
+  --color-accent-600: #0f7871;
+  --color-accent-700: #10605b;
+  --color-accent-800: #124d4a;
+  --color-accent-900: #13403e;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
